@@ -37,7 +37,8 @@
 ### The potential of Recogito annotation tool under development by Pelagios project team [speaker TBC]
 
   - To geotag and otherwise annotate text for spatial analysis.
-  - Relationship between annotation capabilities and formats in Recogitp, Transkribus and IIIF?
+
+  - Relationship between annotation capabilities and formats in Recogito, Transkribus and IIIF?
 
 (c) Technology tools to use in large scale analysis of markes, initials & signatures [speaker TBC]
 
@@ -47,6 +48,6 @@
 
   - Unconstrained and constrained approaches
 
-  Note: Dr Mark Hailwood (Bristol) and Colin Greenstreet (MarineLives/Signs of Literacy) are attending a half day scoping session at the Alan Turing Institute in London on April 27th, 2018 to structure a potential five day digitsl study group in September or December 2018. The topic of this DSG would be "Pattern recognition of signatures and markes in historical manuscripts as a basis for sub-population identification".
+  Note: Dr Mark Hailwood (Bristol) and Colin Greenstreet (MarineLives/Signs of Literacy) are attending a half day scoping session at the Alan Turing Institute in London on April 27th, 2018 to structure a potential five day digital study group in September or December 2018. The topic of this DSG would be "Pattern recognition of signatures and markes in historical manuscripts as a basis for sub-population identification".
 
 **Discussion**
