@@ -16,8 +16,6 @@
 
 (b) Technology tools to support community building for the study of historical literacy
 
-### General:  We are keen to show people the semantic annotation capabilities of IIIF, the annotation suite developed/used,by Digirati [as implemented in National Library of Wales and Indigenous Digital Archive, the text areas annotation capabilities of Transkribus, and the annotation capabilities and annotation plans of Recogito
-
 ### The potential of IIIF [speaker TBC]
 
   - To enable close inspection and comparison of markes, initials and signatures from multiple institutions & archival collections across wide geographies, with the user able to select the criteria by which the markes, initials and signatures are displayed (e.g. all markes of a certain occupational group for a given time period; all markes resembling crosses...).
