@@ -1,6 +1,7 @@
 IIIF Washington DC Conference  - Paper 62
 
 Title:	Creating an IIIF/Transkribus enabled manuscript community to explore C17th literacy
+
 Author keywords: Collaboration, Content community, Literacy, Transkribus, Pattern recognition, Machine learning
 
 Topics:	IIIF and archival collections, IIIF content communities (museums, manuscripts, newspapers, archival content, etc.), IIIF enabled collaboration
