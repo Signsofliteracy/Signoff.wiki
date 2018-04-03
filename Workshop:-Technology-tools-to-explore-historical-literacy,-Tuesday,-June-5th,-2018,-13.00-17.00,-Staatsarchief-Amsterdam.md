@@ -8,15 +8,15 @@
 
 ## Technology themes
 
-(a) Technology tools and processes in use in archives of relevance to historical literacy
+### (a) Technology tools and processes in use in archives of relevance to historical literacy
 
    -  Stadsarchief indexing and transcription programmes [Mark Ponte, Staatsarchief Amsterdam]
 
    -  MarineLives facilitated teams [Colin Greenstreet, MarineLives/Signs of Literacy]
 
-(b) Technology tools to support community building for the study of historical literacy
+### (b) Technology tools to support community building for the study of historical literacy
 
-### The potential of IIIF [speaker TBC]
+**The potential of IIIF [speaker TBC]**
 
   - To enable close inspection and comparison of markes, initials and signatures from multiple institutions & archival collections across wide geographies, with the user able to select the criteria by which the markes, initials and signatures are displayed (e.g. all markes of a certain occupational group for a given time period; all markes resembling crosses...).
 
@@ -26,7 +26,7 @@
 
   [NOTE THAT THIS IS ASPIRATIONAL, AND REQUIRES CONCEPTUAL AND CODING DEVELOPMENT].
 
-### The potential of Transkribus [speaker TBC]
+**The potential of Transkribus [speaker TBC]**
 
   - Building transcribed manuscript corpora for analysis of vocabulary use & orthographic variation by occupation & education level.
 
@@ -34,13 +34,13 @@
 
   - Using text area recognition technology to automatically identify manuscript pages which contain (a) markes, initials and signatures (b) contain the 'metadata' of name, ocupation, place of residence and age [these data are typically at the start of a legal deposition, e.g. English High Court of Admiralty depositions]. Automatic identification of these metadata in manuscript pages, combined with handwriting recognition and processing of these data, would enable large scale automatic or semi-automatic linkage of the metadata to the related markes, initials and signatures, and would enable very large scale analysis of aspects of apparent literacy by complex segment.
 
-### The potential of Recogito annotation tool under development by Pelagios project team [speaker TBC]
+The potential of Recogito annotation tools under development by Pelagios project team [speaker TBC]
 
   - To geotag and otherwise annotate text for spatial analysis.
 
   - Relationship between annotation capabilities and formats in Recogito, Transkribus and IIIF?
 
-(c) Technology tools to use in large scale analysis of markes, initials & signatures [speaker TBC]
+### (c) Technology tools to use in large scale analysis of markes, initials & signatures [speaker TBC]
 
   - Pattern recognition & machine learning- Required skills & technology
 
