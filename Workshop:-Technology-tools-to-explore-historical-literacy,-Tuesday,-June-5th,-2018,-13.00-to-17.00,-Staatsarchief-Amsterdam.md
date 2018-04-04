@@ -4,13 +4,13 @@
 
   (a) Signs of Literacy Community (Colin Greenstreet, MarineLives/Signs of Literacy)
 
-  (b) Examining literacy of C17th mariners using Amsterdam notarial archives and English High Court of Admiralty depositions  (Mark Ponte, Staatsarchief Amsterdam,  & Colin Greenstreet, MarineLives/Signs of Literacy)
+  (b) Examining literacy of C17th mariners using Amsterdam notarial archives and English High Court of Admiralty depositions  (Mark Ponte, Stadsarchief Amsterdam,  & Colin Greenstreet, MarineLives/Signs of Literacy)
 
 ## Technology themes
 
 ### (a) Technology tools and processes in use in archives of relevance to historical literacy
 
-   -  Stadsarchief indexing and transcription programmes [Mark Ponte, Staatsarchief Amsterdam]
+   -  Stadsarchief indexing and transcription programmes [Mark Ponte, Stadsarchief Amsterdam]
 
    -  MarineLives facilitated teams [Colin Greenstreet, MarineLives/Signs of Literacy]
 
