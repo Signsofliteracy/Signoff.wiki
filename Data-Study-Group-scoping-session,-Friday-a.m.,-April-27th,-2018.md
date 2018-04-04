@@ -5,3 +5,9 @@ CONTACTS:
 (1) DSG Director, [Dr Sebastian Vollmer](https://www.linkedin.com/in/sebastian-vollmer-781640128/)
 
 (2) Jules Manser, Partnership Coordinater, Alan Turing Institute
+
+EXAMPLES OF POTENTIAL DATA FOR PATTERN RECOGNITION & MACHINE LEARNING
+
+* [C17th alphabet of initials, 3rd edn, Feb. 27th, 2018](https://www.slideshare.net/ColinGreenstreet/c17th-alphabet-of-initials-3rd-edition)
+
+* [C17th signatures & markes, Feb. 21st, 2018](https://www.slideshare.net/ColinGreenstreet/c17th-signatures-and-markes-88587464)
