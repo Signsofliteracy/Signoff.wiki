@@ -32,7 +32,7 @@
 
   - Using new Transkribus tool for individuals to photograph manuscript pages in archives and to upload, with metadata, to a multi-user generated image corpus.
 
-  - Using text area recognition technology to automatically identify manuscript pages which contain (a) markes, initials and signatures (b) contain the 'metadata' of name, ocupation, place of residence and age [these data are typically at the start of a legal deposition, e.g. English High Court of Admiralty depositions]. Automatic identification of these metadata in manuscript pages, combined with handwriting recognition and processing of these data, would enable large scale automatic or semi-automatic linkage of the metadata to the related markes, initials and signatures, and would enable very large scale analysis of aspects of apparent literacy by complex segment.
+  - Using text area recognition technology to automatically identify manuscript pages which contain (a) markes, initials and signatures (b) contain the 'metadata' of name, occupation, place of residence and age [these data are typically at the start of a legal deposition, e.g. English High Court of Admiralty depositions]. Automatic identification of these metadata in manuscript pages, combined with handwriting recognition and processing of these data, would enable large scale automatic or semi-automatic linkage of the metadata to the related markes, initials and signatures, and would enable very large scale analysis of aspects of apparent literacy by complex segment.
 
 **The potential of Recogito annotation tools under development by Pelagios project team [speaker TBC]**
 
