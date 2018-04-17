@@ -12,6 +12,23 @@ Questions we are addressing include:
 * Were there adult learners?  
 * How did oral facility with multiple languages map (or not) to the literacy of reading and writing?
 
+Events planned for 2018
+
+**Conference presentations**
+
+* IIIF Conference, Monday, May 21st - Friday, May 25th, 2018, Washington D.C.: Colin Greenstreet (MarineLives), 'Creating an IIIF/Transkribus/Recogito Enabled Manuscript Community to Explore C17th Literacy'
+* DH Benelux, Amsterdam, Wednesay, June 6th - Friday, June 8th, 2018: Nga Bellis-Phan (Paris 2 Pantheon-Assas) and Colin Greenstreet (MarineLives), 'MarineLives corpus of 17th century legal records. An example of cross-disciplinary reuse of structured & semi-structured text corpora'
+* Digital Humanities Congress, University of Seffield, September 6th-8th, 2018: Mark Hailwood (Bristol) and Colin Greenstreet (MarineLives), 'Revisiting Historical Literacy: the Potential of Digital Humanities Approaches'
+
+**Workshop**
+
+* Stadsarchief Amsterdam, Tuesday, June 5th, 2018, 13.00-17.00, The Italian Room: 'Technology Tools to Explore Historical Literacy'
+
+Scoping session
+
+* Alan Turing Institute, London: Working on revised proposal for five day Digital Study Group to be held later this year: 
+
+* W
 
 
 
