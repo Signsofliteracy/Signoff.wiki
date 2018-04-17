@@ -1,4 +1,4 @@
-[Signs of Literacy](http://signsofliteracy.org/) is a community for collaborative research into historical literacy.
+## [Signs of Literacy](http://signsofliteracy.org/) is a community for collaborative research into historical literacy.
 
 The community has been initiated by the social venture [Chronoscopic Education](http://chronoscopic.org/), the [MarineLives project](http://www.marinelives.org/wiki/MarineLives) and by social historian, [Dr Mark Hailwood](https://research-information.bristol.ac.uk/en/persons/mark-hailwood(9550e44e-57fe-4a4b-912a-71aeb1fc7d13).html) (Bristol).
 
@@ -12,7 +12,7 @@ Questions we are addressing include:
 * Were there adult learners?  
 * How did oral facility with multiple languages map (or not) to the literacy of reading and writing?
 
-Events planned for 2018
+## Events planned for 2018
 
 **Conference presentations**
 
@@ -24,11 +24,9 @@ Events planned for 2018
 
 * Stadsarchief Amsterdam, Tuesday, June 5th, 2018, 13.00-17.00, The Italian Room: 'Technology Tools to Explore Historical Literacy'
 
-Scoping session
+**Scoping session**
 
-* Alan Turing Institute, London: Working on revised proposal for five day Digital Study Group to be held later this year: 
-
-* W
+* Alan Turing Institute, London: Working on revised proposal for five day Digital Study Group to be held later this year: ['Pattern recognition of signatures and markes in historical manuscripts as a basis for sub-population identification'](https://github.com/Signsofliteracy/Signoff/blob/master/MarineLives_Turing-Accenture%20DSG%20science%20challenges_DEFINITIVE_THREE_12022018.pdf)
 
 
 
