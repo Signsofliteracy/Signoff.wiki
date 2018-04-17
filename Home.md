@@ -18,7 +18,7 @@ Questions we are addressing include:
 
 * IIIF Conference, Monday, May 21st - Friday, May 25th, 2018, Washington D.C.: Colin Greenstreet (MarineLives), 'Creating an IIIF/Transkribus/Recogito Enabled Manuscript Community to Explore C17th Literacy'
 * DH Benelux, Amsterdam, Wednesay, June 6th - Friday, June 8th, 2018: Nga Bellis-Phan (Paris 2 Pantheon-Assas) and Colin Greenstreet (MarineLives), 'MarineLives corpus of 17th century legal records. An example of cross-disciplinary reuse of structured & semi-structured text corpora'
-* Digital Humanities Congress, University of Seffield, September 6th-8th, 2018: Mark Hailwood (Bristol) and Colin Greenstreet (MarineLives), 'Revisiting Historical Literacy: the Potential of Digital Humanities Approaches'
+* Digital Humanities Congress, University of Sheffield, September 6th-8th, 2018: Mark Hailwood (Bristol) and Colin Greenstreet (MarineLives), 'Revisiting Historical Literacy: the Potential of Digital Humanities Approaches'
 
 **Workshop**
 
