@@ -22,7 +22,7 @@ Questions we are addressing include:
 
 **Workshop**
 
-* Stadsarchief Amsterdam, Tuesday, June 5th, 2018, 13.00-17.00, The Italian Room: 'Technology Tools to Explore Historical Literacy'
+* Stadsarchief Amsterdam, Tuesday, June 5th, 2018, 13.00-17.00, The Italian Room: 'Technology Tools to Explore Historical Literacy', hosted by Mark Ponte of the [Alle Amsterdamse Akten project](http://alleamsterdamseakten.nl/) (Amsterdam notarial archives)
 
 **Scoping session**
 
