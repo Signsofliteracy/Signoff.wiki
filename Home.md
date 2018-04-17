@@ -26,7 +26,7 @@ Questions we are addressing include:
 
 **Scoping session**
 
-* Alan Turing Institute, London: Working on revised proposal for five day Digital Study Group to be held later this year: ['Pattern recognition of signatures and markes in historical manuscripts as a basis for sub-population identification'](https://github.com/Signsofliteracy/Signoff/blob/master/MarineLives_Turing-Accenture%20DSG%20science%20challenges_DEFINITIVE_THREE_12022018.pdf)
+* Alan Turing Institute, London, Friday, April 27th, 2018: Working on revised proposal for five day Digital Study Group to be held later this year: ['Pattern recognition of signatures and markes in historical manuscripts as a basis for sub-population identification'](https://github.com/Signsofliteracy/Signoff/blob/master/MarineLives_Turing-Accenture%20DSG%20science%20challenges_DEFINITIVE_THREE_12022018.pdf)
 
 
 
