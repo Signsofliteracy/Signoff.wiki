@@ -20,6 +20,10 @@ Questions we are addressing include:
 * DH Benelux, Amsterdam, Wednesday, June 6th - Friday, June 8th, 2018: Nga Bellis-Phan (Paris 2 Pantheon-Assas) and Colin Greenstreet (MarineLives), 'MarineLives corpus of 17th century legal records. An example of cross-disciplinary reuse of structured & semi-structured text corpora'
 * Digital Humanities Congress, University of Sheffield, September 6th-8th, 2018: Mark Hailwood (Bristol) and Colin Greenstreet (MarineLives), 'Revisiting Historical Literacy: the Potential of Digital Humanities Approaches'
 
+'''Other communications'''
+
+* IIIF Community Call, Wednesday, April 25th, 2018: Analyzing markes, initials & signatures using IIIF images
+
 **Workshop**
 
 * Stadsarchief Amsterdam, Tuesday, June 5th, 2018, 13.00-17.00, The Italian Room: 'Technology Tools to Explore Historical Literacy', hosted by Mark Ponte of the [Alle Amsterdamse Akten project](http://alleamsterdamseakten.nl/) (Amsterdam notarial archives)
@@ -27,6 +31,4 @@ Questions we are addressing include:
 **Scoping session**
 
 * Alan Turing Institute, London, Friday, April 27th, 2018: Working on revised proposal for five day Digital Study Group to be held later this year: ['Pattern recognition of signatures and markes in historical manuscripts as a basis for sub-population identification'](https://github.com/Signsofliteracy/Signoff/blob/master/MarineLives_Turing-Accenture%20DSG%20science%20challenges_DEFINITIVE_THREE_12022018.pdf)
-
-
 
