@@ -20,7 +20,7 @@ Questions we are addressing include:
 * DH Benelux, Amsterdam, Wednesday, June 6th - Friday, June 8th, 2018: Nga Bellis-Phan (Paris 2 Pantheon-Assas) and Colin Greenstreet (MarineLives), 'MarineLives corpus of 17th century legal records. An example of cross-disciplinary reuse of structured & semi-structured text corpora'
 * Digital Humanities Congress, University of Sheffield, September 6th-8th, 2018: Mark Hailwood (Bristol) and Colin Greenstreet (MarineLives), 'Revisiting Historical Literacy: the Potential of Digital Humanities Approaches'
 
-## Other communications
+**Other communications**
 
 * IIIF Community Call, Wednesday, April 25th, 2018: Analyzing markes, initials & signatures using IIIF images
 
