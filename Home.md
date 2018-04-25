@@ -22,7 +22,7 @@ Questions we are addressing include:
 
 **Other communications**
 
-* IIIF Community Call, Wednesday, April 25th, 2018: Analyzing markes, initials & signatures using IIIF images
+* [IIIF Community Call, Wednesday, April 25th, 2018](https://docs.google.com/document/d/1OPp2bOKjpksAT1vh1rF0BOmAWzGgfqz2DJuWsf23amc/edit): Analyzing markes, initials & signatures using IIIF images
 
 **Workshop**
 
