@@ -35,5 +35,3 @@ Questions we are addressing include:
 **Kaggle Research Competition**
 
 * We are considering organising a [Kaggle Research Competition](https://www.kaggle.com/host/research) later in 2018 to develop a Proof of Concept for algorithmic identification of markes, initials and signatures.
-
-![Exploring the potential for a Signs of Literacy sponsored Kaggle Research Competition](https://twitter.com/Marinelivesorg/status/990911132629159936)
