@@ -1,4 +1,4 @@
-![https://twitter.com/Marinelivesorg/status/990911132629159936](Exoloring potential for a Signs of Literacy sponsored Kaggle Research Competition)## [Signs of Literacy](http://signsofliteracy.org/) is a community for collaborative research into historical literacy.
+## [Signs of Literacy](http://signsofliteracy.org/) is a community for collaborative research into historical literacy.
 
 The community has been initiated by the social venture [Chronoscopic Education](http://chronoscopic.org/), the [MarineLives project](http://www.marinelives.org/wiki/MarineLives) and by social historian, [Dr Mark Hailwood](https://research-information.bristol.ac.uk/en/persons/mark-hailwood(9550e44e-57fe-4a4b-912a-71aeb1fc7d13).html) (Bristol).
 
@@ -36,3 +36,4 @@ Questions we are addressing include:
 
 * We are considering organising a [Kaggle Research Competition](https://www.kaggle.com/host/research) later in 2018 to develop a Proof of Concept for algorithmic identification of markes, initials and signatures.
 
+![](https://twitter.com/Marinelivesorg/status/990911132629159936)
