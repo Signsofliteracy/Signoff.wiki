@@ -1,6 +1,6 @@
 ## [Signs of Literacy](http://signsofliteracy.org/) is a community for collaborative research into historical literacy.
 
-The community has been initiated by the social venture [Chronoscopic Education](http://chronoscopic.org/), the [MarineLives project](http://www.marinelives.org/wiki/MarineLives) and by social historian, [Dr Mark Hailwood](https://research-information.bristol.ac.uk/en/persons/mark-hailwood(9550e44e-57fe-4a4b-912a-71aeb1fc7d13).html) (Bristol).
+The community has been initiated by the social venture [Chronoscopic Education](http://chronoscopic.org/), the [MarineLives project](http://www.marinelives.org/wiki/MarineLives) and by social historians, [Dr Mark Hailwood](https://research-information.bristol.ac.uk/en/persons/mark-hailwood(9550e44e-57fe-4a4b-912a-71aeb1fc7d13).html) (Bristol) and [Mark Ponte](https://www.linkedin.com/in/mark-ponte-69bab69/) ([Alle Amsterdamser Akten](http://alleamsterdamseakten.nl/), [Stadsarchief Amsterdam](https://www.amsterdam.nl/stadsarchief)).
 
 Questions we are addressing include:
 
