@@ -2,7 +2,7 @@ IIIF Washington DC Conference  - Paper 62
 
 Date: May 21-25, 2018
 
-Title:	Creating an IIIF/Transkribus enabled manuscript community to explore C17th literacy
+Title:	Creating an IIIF/Transkribus/Recogito enabled manuscript community to explore C17th literacy
 
 Author keywords: Collaboration, Content community, Literacy, Transkribus, Pattern recognition, Machine learning
 
