@@ -26,7 +26,7 @@ Questions we are addressing include:
 
 **Workshop**
 
-* Stadsarchief Amsterdam, Tuesday, June 5th, 2018, 13.00-17.00, The Italian Room: 'Technology Tools to Explore Historical Literacy', hosted by Mark Ponte of the [Alle Amsterdamse Akten project](http://alleamsterdamseakten.nl/) (Amsterdam notarial archives)
+* Stadsarchief Amsterdam, Tuesday, June 5th, 2018, 13.00-17.00, The Italian Room: 'Technology Tools to Explore Historical Literacy', hosted by Mark Ponte of the [Alle Amsterdamse Akten project](http://alleamsterdamseakten.nl/) (Amsterdam notarial archives). [CLICK HERE FOR FINAL AGENDA, TIMETABLE AND PARTICIPANTS](https://github.com/Signsofliteracy/Signoff/blob/master/FINAL_Stadsarchiefworkshop_Agenda_Participants_01062018_FINAL.pdf)
 
 **Kaggle Research Competition**
 
